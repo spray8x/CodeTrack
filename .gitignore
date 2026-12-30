@@ -1,1 +1,6 @@
+.env
+__pycache__/
+*.py[cod]
 shell.nix
+.venv/
+venv/
